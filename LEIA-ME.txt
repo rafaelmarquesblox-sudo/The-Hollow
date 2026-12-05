@@ -1,0 +1,14 @@
+THE HOLLOW: THE LAST DAYS (v14.0 DELUXE)
+========================================
+
+1. COMO GERAR O .JAR NO GITHUB (SEM INSTALAR NADA NO PC):
+   - Extraia este ZIP.
+   - Envie todos os arquivos para o seu repositorio no GitHub.
+   - Abra a aba "Actions" > "Build The Hollow JAR" > "Run workflow".
+   - Baixe o arquivo "TheHollow-LastDays-JAR" em Artifacts e coloque o .jar na pasta /plugins do servidor (Paper/Purpur 1.21.1).
+
+2. COMANDOS IN-GAME (OP / ADMIN):
+   - /hollow level <0-10>   -> Altera o nivel de terror do jogador
+   - /hollow event          -> Forca uma anomalia imediata
+   - /hollow status         -> Mostra nivel, paranoia e base mapeada
+   - /hollow reload         -> Recarrega o config.yml
